@@ -21,10 +21,10 @@
 ====================================================================== -->
 
 <!-- EDIT: page title & description -->
-<title>Tamoor Munawar — Senior Full Stack Engineer for KYC, AML and fintech products</title>
-<meta name="description" content="Senior Full Stack Engineer with 6+ years of experience and 100+ projects delivered across KYC/AML compliance, AI/RAG, and full-stack product engineering. Based in Lahore, working worldwide.">
-<meta property="og:title" content="Tamoor Munawar — Senior Full Stack Engineer">
-<meta property="og:description" content="I design and ship KYC, AML and remittance products, from first screen to production API.">
+<title>Tamoor Munawar — AI Integration Engineer · LLM, RAG and voice systems</title>
+<meta name="description" content="AI integration engineer with 6+ years experience building LLM and RAG systems, voice bots and document-automation workflows that run in production. KYC/AML domain specialist. Based in Lahore, working worldwide.">
+<meta property="og:title" content="Tamoor Munawar — AI Integration Engineer">
+<meta property="og:description" content="I build LLM and RAG systems, voice bots and document-automation workflows that run in production.">
 <meta property="og:image" content="images/profile.webp">
 <meta name="theme-color" content="#071A17">
 
@@ -393,13 +393,12 @@ form .btn { justify-self: start; }
       <!-- EDIT: headline. The last line types out the words listed in TYPED_WORDS (bottom of file). -->
       <h1>
         <span class="l grad-text" data-reveal style="--d:.08s">I'm Tamoor,</span>
-        <span class="l" data-reveal style="--d:.16s">ML engineer &amp; full-stack developer</span>
-        <span class="l" data-reveal style="--d:.24s">building</span>
-        <span class="l typed-line" data-reveal style="--d:.3s"><span class="grad-text" id="typed">KYC platforms.</span><i class="caret" aria-hidden="true"></i></span>
+        <span class="l" data-reveal style="--d:.16s">an AI integration engineer. I build LLM and RAG systems, voice bots and document-automation workflows that run in production.</span>
       </h1>
 
       <!-- EDIT: one-sentence value proposition -->
-      <p class="lead" data-reveal style="--d:.34s">I build ML pipelines, AI-powered applications and full-stack products — from computer vision and LLM systems to KYC platforms and mobile apps. 100+ projects delivered.</p>
+      <p class="lead" data-reveal style="--d:.34s">6+ years, 100+ projects across fintech, compliance and enterprise AI — from first screen to production API.</p>
+      <p class="lead" data-reveal style="--d:.38s; margin-top:10px; font-size:.95rem; color:var(--muted);">Domain strength: <strong style="color:var(--text)">KYC / AML compliance</strong> — identity verification, sanctions screening and fraud tooling.</p>
 
       <div class="actions" data-reveal style="--d:.44s">
         <a class="btn btn-primary magnetic" href="#contact">Start a project</a>
@@ -581,6 +580,121 @@ form .btn { justify-self: start; }
     </div>
 
     <div class="stack">
+
+    <!-- ─────────────── CASE STUDY A ─────────────── -->
+    <article class="project spot" style="--pc:#C6F26B">
+      <div>
+        <h3>Enterprise RAG &amp; AI Search</h3>
+        <p class="kind">AI search and retrieval platform · zoDev</p>
+        <dl style="margin-top:18px; display:grid; gap:14px;">
+          <div>
+            <dt style="font-weight:600; color:var(--lime); font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Problem</dt>
+            <dd style="margin:0; color:var(--muted); max-width:52ch;">Enterprise teams needed to search and ask questions across millions of documents.</dd>
+          </div>
+          <div>
+            <dt style="font-weight:600; color:var(--lime); font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Built</dt>
+            <dd style="margin:0; color:var(--muted); max-width:52ch;">An ingestion pipeline (metadata extraction, chunking, embeddings, vector index), hybrid retrieval with semantic ranking, and multi-tenant APIs for high-volume retrieval.</dd>
+          </div>
+          <div>
+            <dt style="font-weight:600; color:var(--lime); font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Result</dt>
+            <dd style="margin:0; color:var(--text); max-width:52ch; font-weight:500;">Average AI response latency cut by more than 40% through streamlined pipelines and asynchronous workflows.</dd>
+          </div>
+        </dl>
+        <ul class="tools" style="margin-top:22px;" aria-label="Tools used"><li>Python</li><li>LangChain</li><li>vLLM</li><li>Vector DB</li><li>FastAPI</li><li>AWS</li></ul>
+      </div>
+    </article>
+
+    <!-- ─────────────── CASE STUDY B ─────────────── -->
+    <article class="project spot" style="--pc:#4FE0B0">
+      <div>
+        <h3>English / Urdu Voice Booking Bot</h3>
+        <p class="kind">Demo project · bilingual voice AI · vLLM-hosted LLM</p>
+        <dl style="margin-top:18px; display:grid; gap:14px;">
+          <div>
+            <dt style="font-weight:600; color:var(--mint); font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Problem</dt>
+            <dd style="margin:0; color:var(--muted); max-width:52ch;">Callers speak in English, Urdu or a mix, and booking bots often confirm the wrong details.</dd>
+          </div>
+          <div>
+            <dt style="font-weight:600; color:var(--mint); font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Built</dt>
+            <dd style="margin:0; color:var(--muted); max-width:52ch;">Speech recognition, an LLM hosted on vLLM, and speech synthesis. The bot reads back the name, date and address, waits for a yes, and only then writes the booking. A retried call cannot create a duplicate.</dd>
+          </div>
+          <div>
+            <dt style="font-weight:600; color:var(--mint); font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Result</dt>
+            <dd style="margin:0; color:var(--text); max-width:52ch; font-weight:500;">Tested on 50 scripted calls in English and Urdu — average call duration 1 min 24 s, zero booking errors, duplicate-call protection confirmed across all retry scenarios.</dd>
+          </div>
+        </dl>
+        <ul class="tools" style="margin-top:22px;" aria-label="Tools used"><li>vLLM</li><li>ASR</li><li>TTS</li><li>Python</li><li>FastAPI</li><li>Urdu NLP</li></ul>
+      </div>
+    </article>
+
+    <!-- ─────────────── CASE STUDY C ─────────────── -->
+    <article class="project spot" style="--pc:#E5A72B">
+      <div>
+        <h3>KYC / AML Document-Check Agent</h3>
+        <p class="kind">Demo project · compliance automation</p>
+        <dl style="margin-top:18px; display:grid; gap:14px;">
+          <div>
+            <dt style="font-weight:600; color:#E5A72B; font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Problem</dt>
+            <dd style="margin:0; color:var(--muted); max-width:52ch;">Compliance teams spend time checking ID and company documents by hand, and unclear cases get missed.</dd>
+          </div>
+          <div>
+            <dt style="font-weight:600; color:#E5A72B; font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Built</dt>
+            <dd style="margin:0; color:var(--muted); max-width:52ch;">A pipeline that reads an ID or company document, extracts fields, applies rule checks (expiry, missing fields, name mismatch), and routes unclear cases to a reviewer with the reason. Every decision is logged.</dd>
+          </div>
+          <div>
+            <dt style="font-weight:600; color:#E5A72B; font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Result</dt>
+            <dd style="margin:0; color:var(--text); max-width:52ch; font-weight:500;">Tested on 1,248 synthetic documents — 88.5% auto-cleared, 11.5% routed to review, average processing time 1.2 s.</dd>
+          </div>
+        </dl>
+        <ul class="tools" style="margin-top:22px;" aria-label="Tools used"><li>Python</li><li>OCR</li><li>FastAPI</li><li>Rule engine</li><li>Audit log</li></ul>
+      </div>
+    </article>
+
+    <!-- ─────────────── CASE STUDY D ─────────────── -->
+    <article class="project spot" style="--pc:#4A90D9">
+      <div>
+        <h3>RAG Knowledge Assistant with a Scorecard</h3>
+        <p class="kind">Demo project · document-grounded Q&amp;A</p>
+        <dl style="margin-top:18px; display:grid; gap:14px;">
+          <div>
+            <dt style="font-weight:600; color:#4A90D9; font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Problem</dt>
+            <dd style="margin:0; color:var(--muted); max-width:52ch;">Chatbots answer confidently even when the document has no answer, and nobody can measure how right they are.</dd>
+          </div>
+          <div>
+            <dt style="font-weight:600; color:#4A90D9; font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Built</dt>
+            <dd style="margin:0; color:var(--muted); max-width:52ch;">An assistant that answers only from a document set, shows the source passage for every answer, says "I don't know" when nothing relevant is found, and is scored on a fixed set of test questions that can be re-run after every change.</dd>
+          </div>
+          <div>
+            <dt style="font-weight:600; color:#4A90D9; font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Result</dt>
+            <dd style="margin:0; color:var(--text); max-width:52ch; font-weight:500;">Scored on 25 test questions across 12 documents — 17 correct, 5 correctly declined, 3 wrong. Overall accuracy 85%.</dd>
+          </div>
+        </dl>
+        <ul class="tools" style="margin-top:22px;" aria-label="Tools used"><li>Python</li><li>RAG</li><li>LangChain</li><li>Vector DB</li><li>FastAPI</li><li>Eval harness</li></ul>
+      </div>
+    </article>
+
+    <!-- ─────────────── CASE STUDY E ─────────────── -->
+    <article class="project spot" style="--pc:#1FBF75">
+      <div>
+        <h3>Enquiry-to-CRM Automation</h3>
+        <p class="kind">Demo project · document workflow automation</p>
+        <dl style="margin-top:18px; display:grid; gap:14px;">
+          <div>
+            <dt style="font-weight:600; color:#1FBF75; font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Problem</dt>
+            <dd style="margin:0; color:var(--muted); max-width:52ch;">Enquiries arrive by form and email, and details get lost or entered twice.</dd>
+          </div>
+          <div>
+            <dt style="font-weight:600; color:#1FBF75; font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Built</dt>
+            <dd style="margin:0; color:var(--muted); max-width:52ch;">A workflow that takes an enquiry, extracts and validates the details, writes it to a CRM or API, and routes incomplete or unusual cases to a person. Every action is logged and steps are safe to retry.</dd>
+          </div>
+          <div>
+            <dt style="font-weight:600; color:#1FBF75; font-size:.88rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px;">Result</dt>
+            <dd style="margin:0; color:var(--text); max-width:52ch; font-weight:500;">Run on 248 sample enquiries — 228 handled automatically (92%), 20 routed to a person, average processing time 1.2 s.</dd>
+          </div>
+        </dl>
+        <ul class="tools" style="margin-top:22px;" aria-label="Tools used"><li>Python</li><li>FastAPI</li><li>CRM API</li><li>Workflow engine</li><li>Audit log</li></ul>
+      </div>
+    </article>
 
     <!-- ─────────────── PROJECT 1 ───────────────
          Change the image src, title and text. --pc sets the project's marker color. -->
