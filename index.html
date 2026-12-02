@@ -191,7 +191,7 @@ main, .site-footer { position: relative; z-index: 1; }
 .track { display: flex; width: max-content; animation: slide 34s linear infinite; }
 .band:hover .track { animation-play-state: paused; }
 .band span { display: inline-flex; align-items: center; gap: 30px; padding-right: 30px; font-family: var(--font-display); font-weight: 700; font-size: clamp(1.1rem, 2.2vw, 1.6rem); text-transform: uppercase; letter-spacing: .02em; }
-.band span::after { content: "âœ¦"; font-size: .9em; }
+.band span::after { content: "\2726"; font-size: .9em; }
 .band-1 { background: var(--grad); color: var(--on-accent); transform: rotate(-1.6deg); margin: 0 -4vw; box-shadow: 0 20px 50px -25px rgba(198,242,107,.5); }
 .band-2 { margin-top: -6px; background: var(--card); color: var(--text); border-block: 1px solid var(--line); transform: rotate(1.1deg); }
 .band-2 .track { animation-duration: 44s; animation-direction: reverse; }
@@ -347,6 +347,22 @@ form .btn { justify-self: start; }
 .lightbox.open img { transform: none; }
 .lightbox button { position: absolute; top: 18px; right: 18px; width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line); background: rgba(255,255,255,.08); color: #fff; font-size: 1.4rem; cursor: pointer; }
 
+/* Hero stats strip */
+.hero-stats { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+.hstat { display:inline-flex; align-items:center; gap:10px; padding:11px 20px; border-radius:999px; background:rgba(255,255,255,.06); border:1px solid var(--line); transition:border-color .25s; }
+.hstat:hover { border-color:rgba(198,242,107,.4); }
+.hstat-ico { width:28px; height:28px; border-radius:50%; background:rgba(198,242,107,.14); color:var(--lime); display:grid; place-items:center; flex:none; }
+.hstat-ico svg { width:14px; height:14px; }
+.hstat-n { font-family:var(--font-display); font-weight:700; font-size:1.1rem; color:var(--lime); line-height:1; }
+.hstat-l { font-size:.88rem; color:var(--muted); line-height:1.2; }
+
+/* Hero tagline */
+.hero-tagline { display:flex; align-items:center; gap:14px; margin-top:22px; font-size:.93rem; color:var(--muted); }
+.hero-tagline::before, .hero-tagline::after { content:""; flex:0 0 36px; height:1px; background:var(--line); }
+
+/* Hero subtitle (smaller line under h1) */
+.hero-sub { margin-top:14px; font-size:clamp(1rem,1.6vw,1.2rem); color:var(--muted); font-weight:400; max-width:40ch; }
+
 /* Respect people who turn animations off in their system settings */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -392,20 +408,35 @@ form .btn { justify-self: start; }
 
       <!-- EDIT: headline. The last line types out the words listed in TYPED_WORDS (bottom of file). -->
       <h1>
-        <span class="l grad-text" data-reveal style="--d:.08s">I'm Tamoor,</span>
-        <span class="l" data-reveal style="--d:.16s">an AI Product Engineer</span>
-        <span class="l" data-reveal style="--d:.22s">who ships FinTech and</span>
-        <span class="l" data-reveal style="--d:.28s">compliance products end to end.</span>
+        <span class=”l” data-reveal style=”--d:.08s”>I'm <span class=”grad-text”>Tamoor,</span></span>
+        <span class=”l” data-reveal style=”--d:.16s”>an AI Product</span>
+        <span class=”l grad-text” data-reveal style=”--d:.22s”>Engineer</span>
       </h1>
 
-      <!-- EDIT: one-sentence value proposition -->
-      <p class=”lead” data-reveal style=”--d:.34s”>Backend · frontend · mobile · AI integration (LLM / RAG / MCP) · QA automation · business analysis — 6+ years, one engineer across the whole stack. Currently at LiveEx Shield building an AML platform.</p>
-      <p class=”lead” data-reveal style=”--d:.38s; margin-top:10px; font-size:.95rem; color:var(--muted);”>Domain strength: <strong style=”color:var(--text)”>AML / KYC compliance</strong> — transaction monitoring, sanctions & PEP screening, fraud tooling. CAMS certification in progress.</p>
+      <p class=”hero-sub” data-reveal style=”--d:.28s”>who ships FinTech and compliance products end to end.</p>
 
-      <div class="actions" data-reveal style="--d:.44s">
-        <a class="btn btn-primary magnetic" href="#contact">Start a project</a>
-        <a class="btn btn-ghost" href="#work"><span class="play" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M1 0l9 5-9 5z" fill="currentColor"/></svg></span>See the work</a>
+      <!-- Stats strip -->
+      <div class=”hero-stats” data-reveal style=”--d:.34s”>
+        <div class=”hstat”>
+          <span class=”hstat-ico”><svg viewBox=”0 0 24 24” fill=”none” stroke=”currentColor” stroke-width=”2.2” stroke-linecap=”round” stroke-linejoin=”round”><path d=”M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z”/></svg></span>
+          <span><span class=”hstat-n”>100+</span><br><span class=”hstat-l”>Projects Delivered</span></span>
+        </div>
+        <div class=”hstat”>
+          <span class=”hstat-ico”><svg viewBox=”0 0 24 24” fill=”none” stroke=”currentColor” stroke-width=”2.2” stroke-linecap=”round” stroke-linejoin=”round”><circle cx=”12” cy=”12” r=”10”/><path d=”M12 6v6l4 2”/></svg></span>
+          <span><span class=”hstat-n”>6+</span><br><span class=”hstat-l”>Years Experience</span></span>
+        </div>
+        <div class=”hstat”>
+          <span class=”hstat-ico”><svg viewBox=”0 0 24 24” fill=”none” stroke=”currentColor” stroke-width=”2.2” stroke-linecap=”round” stroke-linejoin=”round”><path d=”M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z”/></svg></span>
+          <span><span class=”hstat-n”>FinTech</span><br><span class=”hstat-l”>&amp; AML Focus</span></span>
+        </div>
       </div>
+
+      <div class=”actions” data-reveal style=”--d:.42s”>
+        <a class=”btn btn-primary magnetic” href=”#work”>Explore My Work <svg style=”width:16px;height:16px;margin-left:2px” viewBox=”0 0 24 24” fill=”none” stroke=”currentColor” stroke-width=”2.5” stroke-linecap=”round” stroke-linejoin=”round”><path d=”M5 12h14M12 5l7 7-7 7”/></svg></a>
+        <a class=”btn btn-ghost” href=”#contact”><span class=”play” aria-hidden=”true”><svg viewBox=”0 0 10 10”><path d=”M1 0l9 5-9 5z” fill=”currentColor”/></svg></span>Get in touch</a>
+      </div>
+
+      <p class=”hero-tagline” data-reveal style=”--d:.5s”>Real Problems. Smarter Solutions. <span class=”grad-text”>Powered by AI.</span></p>
     </div>
 
     <!-- Your photo in an arch frame, with floating project screens and badges.
@@ -418,7 +449,7 @@ form .btn { justify-self: start; }
       <div class="float f-b" data-depth="-22"><img src="images/ssm-hub.webp" width="1600" height="900" alt="Send Money Hub app screens"></div>
       <!-- EDIT: badge numbers -->
       <div class="badge b-exp" data-depth="-14"><b>6+</b><small>Years<br>experience</small></div>
-      <div class="badge b-proj" data-depth="18"><b>100+</b><small>Projects<br>delivered</small></div>
+      <div class="badge b-proj" data-depth="18"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><span><b style="font-size:1rem;display:block">Building</b><small>Scalable Solutions</small></span></div>
       <div class="badge b-ok" data-depth="22"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b style="font-size:1.05rem;display:block">Identity verified</b><small>Sanctions &amp; PEP clear</small></span></div>
     </div>
   </div>
